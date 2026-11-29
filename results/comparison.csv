@@ -1,0 +1,14 @@
+Metric,Original CLIP,Full Fine-Tuning,LoRA
+Training loss (final epoch),—,0.039,0.1863
+Validation loss (final epoch),—,0.1679,0.2318
+Test loss,1.1695,0.1563,0.2111
+Image-to-text R@1 (%),54.61,55.68,60.13
+Image-to-text R@5 (%),81.55,83.86,87.73
+Text-to-image R@1 (%),53.71,57.33,61.61
+Text-to-image R@5 (%),80.72,82.37,86.49
+Total parameters,151277313.0,151277313.0,151768833.0
+Trainable parameters,0.0,151277313.0,491520.0
+Trainable percentage (%),0.0,100.0,0.3239
+Training time (seconds),—,1987.7,2406.2
+Peak GPU memory (GB),—,—,—
+Checkpoint size (MB),—,580.6,5.37
